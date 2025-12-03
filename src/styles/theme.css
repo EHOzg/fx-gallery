@@ -1,0 +1,29 @@
+/* 10 个动态主色调（对应 Tailwind 的 50~900 + 500 为主色） */
+:root {
+  --color-primary-50: #fff1f0;
+  --color-primary-100: #ffd7d3;
+  --color-primary-200: #ffb3a7;
+  --color-primary-300: #ff8781;
+  --color-primary-400: #ff5c5c;
+  --color-primary-500: #ff2e3b;
+  --color-primary-600: #e62931;
+  --color-primary-700: #cc1f27;
+  --color-primary-800: #b3191f;
+  --color-primary-900: #991214;
+}
+
+/* 暗黑模式自动反转 */
+.dark {
+  --color-primary-50: #991214;
+  --color-primary-100: #b3191f;
+  --color-primary-500: #ff8781;
+  --color-primary-600: #ffb3a7;
+  --color-primary-700: #ffd7d3;
+}
+
+*,
+*::before,
+*::after {
+  transition: background-color 0.4s ease, color 0.4s ease,
+    border-color 0.4s ease;
+}
